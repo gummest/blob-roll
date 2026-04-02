@@ -1,0 +1,22 @@
+# Unity
+Library/
+Temp/
+Obj/
+Build/
+UserSettings/
+.vs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Asset files (stored in MinIO)
+*.glb
+*.fbx
+*.png
+*.jpg
